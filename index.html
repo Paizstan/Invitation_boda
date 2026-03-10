@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitacion de Boda | Katherine & Stanley</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Sobre animado: se muestra al entrar y desaparece al tocarlo -->
+    <div id="envelopeOverlay" class="env-overlay">
+      <div class="env-scene">
+        <p class="env-hint">✉️ &nbsp; Toca para abrir tu invitacion</p>
+        <div class="env-box" id="envelopeBox">
+          <!-- Cuerpo trasero del sobre -->
+          <div class="env-back"></div>
+          <!-- Cuerpo frontal con pliegues decorativos -->
+          <div class="env-front"></div>
+          <!-- Tarjeta interna que sube al abrir -->
+          <div class="env-letter">
+            <p class="env-letter__names">Katherine <span>&</span> Stanley</p>
+            <p class="env-letter__date">26 &middot; IX &middot; 2026</p>
+          </div>
+          <!-- Sello de cera -->
+          <div class="env-seal">K & S</div>
+          <!-- Solapa animada -->
+          <div class="env-flap"></div>
+        </div>
+      </div>
+    </div>
+
+    <header class="intro" id="inicio">
+      <div class="intro__overlay"></div>
+      <div class="container intro__content">
+        <p class="intro__couple">Katherine & Stanley</p>
+        <h1>La cosa se puso seria...</h1>
+        <button class="btn btn-primary" id="btnVerInvitacion" type="button">
+          Haz click y descubre nuestra historia
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section reveal" id="portada">
+        <div class="container section-card portada">
+          <img
+            src="/images/foto2.jpg"
+            alt="Katherine y Stanley"
+            class="hero-image"
+          />
+          <div>
+            <p class="eyebrow">Con mucha alegria</p>
+            <h2>Katherine <span>&</span> Stanley</h2>
+            <p class="section-text">
+              Te invitamos a celebrar el comienzo de nuestra nueva historia.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="mensaje">
+        <div class="container">
+          <div class="mensaje-card">
+            <div class="ornament">✦ ✦ ✦</div>
+            <h3>Un dia para recordar</h3>
+            <p class="section-text" id="romanticMessage">
+              "Despues de tantos momentos compartidos, elegimos darnos el si
+              para siempre. Queremos vivir esta alegria junto a ti. Vamos a
+              celebrarlo a lo grande."
+            </p>
+            <div class="date-badge">
+              <span class="date-badge__label">Sabado</span>
+              <span class="date-badge__day">26</span>
+              <span class="date-badge__month">Septiembre 2026</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="contador">
+        <div class="container section-card">
+          <p class="eyebrow">Cuenta regresiva</p>
+          <h3>Falta muy poco</h3>
+          <div class="countdown" id="countdown">
+            <article><span id="days">0</span><small>Dias</small></article>
+            <article><span id="hours">0</span><small>Horas</small></article>
+            <article><span id="minutes">0</span><small>Minutos</small></article>
+            <article>
+              <span id="seconds">0</span><small>Segundos</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="evento">
+        <div class="container">
+          <div class="evento-card">
+            <div class="evento-block">
+              <span class="evento-icon">💒</span>
+              <p class="eyebrow">Ceremonia</p>
+              <h3 id="ceremonyPlace">Finca Agustina</h3>
+              <p class="section-text" id="ceremonyAddress">
+                Carretera Troncal Del Norte km 69,<br />Las Cuevitas,
+                Chalatenango
+              </p>
+              <p class="evento-time" id="ceremonyTime">4:00 p. m.</p>
+              <a
+                class="btn btn-outline"
+                id="mapsLink"
+                href="https://maps.app.goo.gl/P7tZHbehChDUaeCMA"
+                target="_blank"
+                rel="noopener"
+              >
+                📍 Ver en Google Maps
+              </a>
+            </div>
+
+            <div class="evento-divider">
+              <span>♥</span>
+            </div>
+
+            <div class="evento-block">
+              <span class="evento-icon">🥂</span>
+              <p class="eyebrow">Recepcion</p>
+              <h3 id="receptionPlace">Finca Agustina</h3>
+              <p class="section-text evento-sub">Mismo lugar, misma magia</p>
+              <p class="evento-time" id="receptionTime">6:00 p. m.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="itinerario">
+        <div class="container section-card">
+          <h3>Itinerario</h3>
+          <ul class="timeline">
+            <li>
+              <span class="timeline__icon">💒</span>
+              <div>
+                <strong>Ceremonia</strong>
+                <small>4:00 p. m.</small>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__icon">🥂</span>
+              <div>
+                <strong>Recepcion</strong>
+                <small>6:00 p. m.</small>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__icon">🍽️</span>
+              <div>
+                <strong>Cena</strong>
+                <small>7:30 p. m.</small>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__icon">💃</span>
+              <div>
+                <strong>Baile</strong>
+                <small>9:00 p. m.</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section reveal" id="galeria">
+        <div class="container section-card">
+          <p class="eyebrow">Galeria</p>
+          <h3>Nuestros recuerdos</h3>
+          <div class="gallery-grid">
+            <img src="/images/foto1.jpg" alt="Foto de la pareja 1" />
+            <img src="/images/foto2.jpg" alt="Foto de la pareja 2" />
+            <img src="/images/foto3.jpg" alt="Foto de la pareja 3" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="regalo">
+        <div class="container">
+          <div class="gift-card">
+            <p class="eyebrow">Regalo</p>
+            <h3>Tu presencia es nuestro mejor regalo</h3>
+            <p class="section-text">
+              Si deseas apoyarnos con un detalle, puedes hacerlo por
+              transferencia.
+            </p>
+            <p class="gift-bank">FEDE CREDITO</p>
+            <p class="gift-account" id="giftAccountNumber">330000315158</p>
+            <button
+              class="btn btn-secondary"
+              id="copyGiftAccount"
+              type="button"
+            >
+              Copiar numero de cuenta
+            </button>
+            <p
+              class="form-message"
+              id="giftCopyMessage"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="confirmacion">
+        <div class="container section-card">
+          <p class="eyebrow">Confirmacion de asistencia</p>
+          <h3>Confirmanos tu presencia</h3>
+          <form id="rsvpForm" class="rsvp-form">
+            <label>
+              Nombre
+              <input type="text" name="nombre" required />
+            </label>
+
+            <label>
+              Asistira?
+              <select name="asistencia" required>
+                <option value="">Selecciona una opcion</option>
+                <option value="Si">Si</option>
+                <option value="No">No</option>
+              </select>
+            </label>
+
+            <label>
+              Cantidad de personas
+              <input
+                type="number"
+                name="cantidad"
+                min="1"
+                max="10"
+                value="1"
+                required
+              />
+            </label>
+
+            <button class="btn btn-primary" type="submit">
+              Enviar confirmacion
+            </button>
+            <p
+              class="form-message"
+              id="formMessage"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section reveal" id="musica">
+        <div class="container section-card music-section">
+          <p class="eyebrow">Musica</p>
+          <h3>Ambiente romantico</h3>
+          <button class="btn btn-secondary" id="musicToggle" type="button">
+            Reproducir musica
+          </button>
+          <audio
+            id="weddingAudio"
+            src="/audio/music.mp3"
+            preload="none"
+            loop
+          ></audio>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
